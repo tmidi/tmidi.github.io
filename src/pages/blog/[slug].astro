@@ -21,6 +21,14 @@ const { Content } = await render(post);
 ---
 <Base title={`${post.data.title} | ${SITE_TITLE}`} description={post.data.description ?? post.data.title}>
   <article class="wrap">
+    <a class="post-banner" href="http://typingrabbit.com">
+      <img
+        src="/images/typing-rabbit-970x250.png"
+        width="970"
+        height="250"
+        alt="Try Typing Rabbit, a free touch typing coach that notices when you glance down"
+      />
+    </a>
     <h1>{post.data.title}</h1>
     <p class="meta-line">
       {isoDate(post.data.pubDate)}
@@ -42,3 +50,15 @@ const { Content } = await render(post);
     </nav>
   </article>
 </Base>
+
+<style>
+  .post-banner {
+    display: block;
+    margin-block: 1.5rem;
+  }
+
+  .post-banner img {
+    display: block;
+    height: auto;
+  }
+</style>
